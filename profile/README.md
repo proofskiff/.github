@@ -1,6 +1,8 @@
-ProofSkiff runs AI-delivered QA checks for small teams that test checkout, billing, orders, or inventory by hand. Bring one release risk to a free 20-minute walkthrough. We’ll show how a scoped check ties evidence to the exact build tested.
+ProofSkiff provides AI release QA for checkout, billing, orders, and inventory. Usage pricing is planned at measured model token cost plus 100%.
 
-**[Book a free 20-minute walkthrough →](https://proofskiff.com/book/?utm_source=github&utm_medium=profile&utm_campaign=org-profile)**
+**[Create a workspace, no card needed →](https://proofskiff.com/start/)**
+
+Prefer to talk first? [Book a free 20-minute walkthrough](https://proofskiff.com/book/?utm_source=github&utm_medium=profile&utm_campaign=org-profile). We'll show how a scoped check ties evidence to the exact build tested.
 
 **Illustrative walkthrough · no tests were run.** The warehouse confirms one inspection twice. Billing refunds the customer once, but Inventory puts two units back on sale.
 
